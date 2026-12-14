@@ -30,4 +30,7 @@ LIS Alaciados vende extensiones de cabello premium. Este repositorio reúne el c
 
 - Usar `pnpm` e instalar dependencias con `pnpm install`. Ejecutar `pnpm dev` para desarrollo y `pnpm lint` para revisar cambios de código. Ejecutar `pnpm build` cuando el cambio pueda afectar la compilación.
 - Seguir la estructura existente de Next.js App Router, TypeScript, Tailwind CSS y componentes de `components/ui`.
+- Para cambios de UI, revisar primero los componentes existentes. Usar el MCP de shadcn cuando ayude a buscar o instalar componentes, reutilizar los del proyecto o adaptar componentes base al diseño de la app.
+- Usar herramientas MCP o skills, como Playwright, cuando ayuden a depurar o verificar un cambio. Antes de instalar una herramienta MCP o una skill, avisar al usuario qué se instalará y por qué hace falta. Si ya está disponible, usarla directamente cuando corresponda.
+- Buscar la guía de la versión instalada en `node_modules/next/dist/docs/llms.txt`. Para cambios que afecten rutas o páginas, verificar el flujo con `pnpm dev` y usar Next DevTools para consultar errores o problemas de compilación cuando esté disponible. El servidor de desarrollo también expone `/_next/mcp` para clientes que se conecten directamente.
 - Mantener estas instrucciones compartidas entre Codex y Claude Code. Registrar aquí las decisiones de producto o arquitectura que afecten el trabajo futuro una vez acordadas.

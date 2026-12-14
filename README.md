@@ -22,3 +22,7 @@ pnpm dev
 Abre [localhost:3000](http://localhost:3000) para ver la app. Usa `pnpm lint` para revisar el código y `pnpm build` para comprobar la compilación.
 
 Las instrucciones de trabajo para Codex y Claude Code están en [AGENTS.md](AGENTS.md).
+
+### Next DevTools
+
+Con `pnpm dev` en marcha, Next DevTools permite consultar rutas, errores y problemas de compilación. Claude Code usa la configuración del repositorio en [`.mcp.json`](.mcp.json). Para registrar el mismo servidor en Codex CLI, ejecuta `codex mcp add next-devtools -- npx -y next-devtools-mcp@latest` una vez y abre una sesión nueva. El comando registra el servidor en la configuración de usuario de Codex.
